@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Выбор валюты";
+}
+
+<h2>Выберите валюту</h2>
+
+<form asp-action="ChangeCurrency" method="post">
+    <select name="currency">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="UAH">UAH</option>
+    </select>
+    <button type="submit">Save</button>
+</form>
+
+<br />
+
+<a asp-action="Index">Назад</a>

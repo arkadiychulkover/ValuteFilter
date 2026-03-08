@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "Вход";
+}
+
+<h2>Вход</h2>
+
+@if (ViewBag.Error != null)
+{
+    <div style="color: red;">@ViewBag.Error</div>
+}
+
+<form method="post">
+    <div>
+        <label>Логин:</label>
+        <input type="text" name="username" required />
+    </div>
+    <div>
+        <label>Пароль:</label>
+        <input type="password" name="password" required />
+    </div>
+    <button type="submit">Войти</button>
+</form>
+
+<p>
+    Нет аккаунта? <a asp-action="Register">Зарегистрироваться</a>
+</p>

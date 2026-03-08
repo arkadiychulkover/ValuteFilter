@@ -1,0 +1,32 @@
+﻿@{
+    ViewData["Title"] = "Главная";
+    var currency = ViewBag.Currency as string ?? "USD";
+}
+
+<h2>Товары</h2>
+
+<p>Текущая валюта: <b>@currency</b></p>
+
+<a asp-action="ChangeCurrency">Сменить валюту</a>
+
+<table class="table">
+    <tr>
+        <th>Товар</th>
+        <th>Цена</th>
+    </tr>
+
+    <tr>
+        <td>Ноутбук</td>
+        <td>1000 @currency</td>
+    </tr>
+
+    <tr>
+        <td>Телефон</td>
+        <td>500 @currency</td>
+    </tr>
+
+    <tr>
+        <td>Наушники</td>
+        <td>100 @currency</td>
+    </tr>
+</table>
